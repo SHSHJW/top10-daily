@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:29:56.490Z",
+  "updatedAt": "2026-11-29T03:28:37.448Z",
   "items": [
     {
       "rank": 1,
@@ -21,51 +21,6 @@
     },
     {
       "rank": 3,
-      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
-      "artist": "Hana Bank",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/47/6e/90476ed0-fb0f-8f62-f387-173a156bb99b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 4,
-      "title": "까사TCG",
-      "artist": "CHANHO LEE",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EA%B9%8C%EC%82%ACtcg/id6796545653",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/80/b3/1b80b3fc-5217-250a-c64e-deeffe12c4fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 5,
-      "title": "온라인 패션 스토어 무신사",
-      "artist": "MUSINSA Co.,Ltd",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%A8%EC%85%98-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%AC%B4%EC%8B%A0%EC%82%AC/id1003139529",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/f9/6f/15f96f8f-e126-5cbd-59ea-525ff1a492ee/iOS26Appicon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 6,
-      "title": "Google Gemini",
-      "artist": "Google",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 7,
-      "title": "실손24",
-      "artist": "Korean Insurance Development Institute Inc.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%8B%A4%EC%86%9024/id6553966660",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4e/5e/bf4e5e78-14f8-927e-4a0d-74a72c8e9dce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 8,
       "title": "유니클로 UNIQLO - 쇼핑",
       "artist": "UNIQLO CO., LTD.",
       "category": "",
@@ -74,21 +29,66 @@
       "price": "무료"
     },
     {
-      "rank": 9,
-      "title": "모바일 건강보험증",
-      "artist": "국민건강보험공단",
+      "rank": 4,
+      "title": "온라인 패션 스토어 무신사",
+      "artist": "MUSINSA Co.,Ltd",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EC%A6%9D/id6444602589",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/82/24/8d8224a7-6635-0d9e-fbeb-78516b3335d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%A8%EC%85%98-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%AC%B4%EC%8B%A0%EC%82%AC/id1003139529",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/f9/6f/15f96f8f-e126-5cbd-59ea-525ff1a492ee/iOS26Appicon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 5,
+      "title": "까사TCG",
+      "artist": "CHANHO LEE",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EA%B9%8C%EC%82%ACtcg/id6796545653",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/80/b3/1b80b3fc-5217-250a-c64e-deeffe12c4fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 6,
+      "title": "DramaWave -일본 / 한국 / 인기 단편 드라마",
+      "artist": "SKYWORK AI PTE LTD",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/dramawave-%EC%9D%BC%EB%B3%B8-%ED%95%9C%EA%B5%AD-%EC%9D%B8%EA%B8%B0-%EB%8B%A8%ED%8E%B8-%EB%93%9C%EB%9D%BC%EB%A7%88/id6670430706",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/9e/ef/899eef44-3153-8eff-f71d-afa81408d15d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 7,
+      "title": "Google Gemini",
+      "artist": "Google",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
+      "title": "듀오링고(Duolingo): 언어 학습",
+      "artist": "Duolingo",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0-duolingo-%EC%96%B8%EC%96%B4-%ED%95%99%EC%8A%B5/id570060128",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/b3/f2/deb3f2ac-20ea-3015-e957-79fef651a3c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
+      "title": "네이버페이",
+      "artist": "Naver Financial Corporation",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/9c/f7/659cf71d-3b47-0535-b6dd-f2696142c249/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 10,
-      "title": "신한 슈퍼SOL - 신한 유니버셜 금융 앱",
-      "artist": "SHINHAN BANK",
+      "title": "bhc 치킨 - Tasty, Crispy, Juicy!",
+      "artist": "Dining Brands Group Co., Ltd.",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%ED%95%9C-%EC%8A%88%ED%8D%BCsol-%EC%8B%A0%ED%95%9C-%EC%9C%A0%EB%8B%88%EB%B2%84%EC%85%9C-%EA%B8%88%EC%9C%B5-%EC%95%B1/id357484932",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/f2/73/21f273b5-95ec-b2d6-a461-18560bb585ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/bhc-%EC%B9%98%ED%82%A8-tasty-crispy-juicy/id6740256361",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/ea/31/f3ea3188-4691-2af8-42fb-85b64f36d81f/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
