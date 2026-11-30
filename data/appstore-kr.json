@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:28:37.448Z",
+  "updatedAt": "2026-11-30T03:56:34.244Z",
   "items": [
     {
       "rank": 1,
@@ -21,6 +21,15 @@
     },
     {
       "rank": 3,
+      "title": "올리브영",
+      "artist": "CJ Olive Young Corporation",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81/id873779010",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/18/d5/8f18d5b1-679f-0b71-1ad3-d4f0b9eac351/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 4,
       "title": "유니클로 UNIQLO - 쇼핑",
       "artist": "UNIQLO CO., LTD.",
       "category": "",
@@ -29,25 +38,7 @@
       "price": "무료"
     },
     {
-      "rank": 4,
-      "title": "온라인 패션 스토어 무신사",
-      "artist": "MUSINSA Co.,Ltd",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%A8%EC%85%98-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%AC%B4%EC%8B%A0%EC%82%AC/id1003139529",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/f9/6f/15f96f8f-e126-5cbd-59ea-525ff1a492ee/iOS26Appicon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
       "rank": 5,
-      "title": "까사TCG",
-      "artist": "CHANHO LEE",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EA%B9%8C%EC%82%ACtcg/id6796545653",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/80/b3/1b80b3fc-5217-250a-c64e-deeffe12c4fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 6,
       "title": "DramaWave -일본 / 한국 / 인기 단편 드라마",
       "artist": "SKYWORK AI PTE LTD",
       "category": "",
@@ -56,16 +47,16 @@
       "price": "무료"
     },
     {
-      "rank": 7,
-      "title": "Google Gemini",
-      "artist": "Google",
+      "rank": 6,
+      "title": "온라인 패션 스토어 무신사",
+      "artist": "MUSINSA Co.,Ltd",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%A8%EC%85%98-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%AC%B4%EC%8B%A0%EC%82%AC/id1003139529",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/f9/6f/15f96f8f-e126-5cbd-59ea-525ff1a492ee/iOS26Appicon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "듀오링고(Duolingo): 언어 학습",
       "artist": "Duolingo",
       "category": "",
@@ -74,21 +65,30 @@
       "price": "무료"
     },
     {
-      "rank": 9,
-      "title": "네이버페이",
-      "artist": "Naver Financial Corporation",
+      "rank": 8,
+      "title": "Google Gemini",
+      "artist": "Google",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/9c/f7/659cf71d-3b47-0535-b6dd-f2696142c249/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
+      "title": "Trip.com 트립닷컴 - 여행 할인 예약",
+      "artist": "Trip.com Travel Singapore Pte. Ltd.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/trip-com-%ED%8A%B8%EB%A6%BD%EB%8B%B7%EC%BB%B4-%EC%97%AC%ED%96%89-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD/id681752345",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/ca/33/57ca3376-a4dd-8044-71fd-54a5bc51c977/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 10,
-      "title": "bhc 치킨 - Tasty, Crispy, Juicy!",
-      "artist": "Dining Brands Group Co., Ltd.",
+      "title": "ChatGPT",
+      "artist": "OpenAI OpCo, LLC",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/bhc-%EC%B9%98%ED%82%A8-tasty-crispy-juicy/id6740256361",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/ea/31/f3ea3188-4691-2af8-42fb-85b64f36d81f/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/d8/a7/04d8a7fa-77ca-bf40-12e4-5f32c94b8824/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
