@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:59:37.144Z",
+  "updatedAt": "2026-12-03T21:57:55.031Z",
   "items": [
     {
       "rank": 1,
@@ -16,11 +16,20 @@
       "artist": "Anthropic PBC",
       "category": "",
       "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/d0/01/cbd00164-5972-2947-c939-02422d04e47c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/cb/db/f2cbdb69-e940-3a5b-8d08-9316b8b454f7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 3,
+      "title": "키링 - 나만의 비서",
+      "artist": "Levit Incorporation",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 4,
       "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
       "artist": "Hana Bank",
       "category": "",
@@ -29,7 +38,7 @@
       "price": "무료"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "땡겨요",
       "artist": "SHINHAN BANK",
       "category": "",
@@ -38,57 +47,48 @@
       "price": "무료"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Google Gemini",
       "artist": "Google",
       "category": "",
       "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 6,
-      "title": "올리브영",
-      "artist": "CJ Olive Young Corporation",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81/id873779010",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/18/d5/8f18d5b1-679f-0b71-1ad3-d4f0b9eac351/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 7,
+      "title": "Spotify (스포티파이) : 뮤직 & 팟캐스트 앱",
+      "artist": "Spotify",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/spotify-%EC%8A%A4%ED%8F%AC%ED%8B%B0%ED%8C%8C%EC%9D%B4-%EB%AE%A4%EC%A7%81-%ED%8C%9F%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%95%B1/id324684580",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
+      "title": "우리동네GS (GS25, GS더프레시, 와인25플러스)",
+      "artist": "GS Retail Co., Ltd.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4gs-gs25-gs%EB%8D%94%ED%94%84%EB%A0%88%EC%8B%9C-%EC%99%80%EC%9D%B825%ED%94%8C%EB%9F%AC%EC%8A%A4/id426644449",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/48/39/38483915-57a0-5190-1adf-508979664689/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
+      "title": "쿠펀치",
+      "artist": "Coupang Corp.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%BF%A0%ED%8E%80%EC%B9%98/id1463753771",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/84/46/4d844662-8700-eef2-85aa-6d799e65f876/AppIcon-fats-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 10,
       "title": "실손24",
       "artist": "Korean Insurance Development Institute Inc.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%EC%8B%A4%EC%86%9024/id6553966660",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4e/5e/bf4e5e78-14f8-927e-4a0d-74a72c8e9dce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 8,
-      "title": "Spotify (스포티파이) : 뮤직 & 팟캐스트 앱",
-      "artist": "Spotify",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/spotify-%EC%8A%A4%ED%8F%AC%ED%8B%B0%ED%8C%8C%EC%9D%B4-%EB%AE%A4%EC%A7%81-%ED%8C%9F%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%95%B1/id324684580",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/df/5e/76df5eff-d126-1510-5157-995180675613/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 9,
-      "title": "Trip.com 트립닷컴 - 여행 할인 예약",
-      "artist": "Trip.com Travel Singapore Pte. Ltd.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/trip-com-%ED%8A%B8%EB%A6%BD%EB%8B%B7%EC%BB%B4-%EC%97%AC%ED%96%89-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD/id681752345",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/ca/33/57ca3376-a4dd-8044-71fd-54a5bc51c977/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 10,
-      "title": "운전면허 PLUS - 운전면허 필기시험(2026최신판)",
-      "artist": "Adrock Advertainment",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/c1/db/0bc1dbc6-aef4-a45e-43c0-5290fb31c0e8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
