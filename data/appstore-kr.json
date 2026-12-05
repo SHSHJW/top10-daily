@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:25:47.997Z",
+  "updatedAt": "2026-12-05T04:03:16.667Z",
   "items": [
     {
       "rank": 1,
@@ -21,20 +21,20 @@
     },
     {
       "rank": 3,
-      "title": "키링 - 나만의 비서",
-      "artist": "Levit Incorporation",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 4,
       "title": "Claude by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
       "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/cb/db/f2cbdb69-e940-3a5b-8d08-9316b8b454f7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 4,
+      "title": "키링 - 나만의 비서",
+      "artist": "Levit Incorporation",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -57,6 +57,15 @@
     },
     {
       "rank": 7,
+      "title": "Trip.com 트립닷컴 - 여행 할인 예약",
+      "artist": "Trip.com Travel Singapore Pte. Ltd.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/trip-com-%ED%8A%B8%EB%A6%BD%EB%8B%B7%EC%BB%B4-%EC%97%AC%ED%96%89-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD/id681752345",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
       "title": "카카오 T 픽커 - 퀵, 도보, 대리, 한차배송",
       "artist": "Kakao Mobility Corp.",
       "category": "",
@@ -65,30 +74,21 @@
       "price": "무료"
     },
     {
-      "rank": 8,
-      "title": "대한민국 모바일신분증",
-      "artist": "행정안전부",
+      "rank": 9,
+      "title": "Spotify (스포티파이) : 뮤직 & 팟캐스트 앱",
+      "artist": "Spotify",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%8B%A0%EB%B6%84%EC%A6%9D/id1599450372",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/f7/6b/cdf76b8f-aa68-cfde-aa29-b45b9f22e0a6/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/spotify-%EC%8A%A4%ED%8F%AC%ED%8B%B0%ED%8C%8C%EC%9D%B4-%EB%AE%A4%EC%A7%81-%ED%8C%9F%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%95%B1/id324684580",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "쿠펀치",
       "artist": "Coupang Corp.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%EC%BF%A0%ED%8E%80%EC%B9%98/id1463753771",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/84/46/4d844662-8700-eef2-85aa-6d799e65f876/AppIcon-fats-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 10,
-      "title": "건강보험25시",
-      "artist": "국민건강보험공단",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%9825%EC%8B%9C/id375279377",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/16/0b/cc160b54-003c-5e1e-ecae-9be3dab70782/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
