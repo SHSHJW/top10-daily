@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:03:16.667Z",
+  "updatedAt": "2026-12-06T03:40:45.478Z",
   "items": [
     {
       "rank": 1,
@@ -7,11 +7,20 @@
       "artist": "Pickle Company",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/b4/10/81b410ac-421e-1243-5c5f-9fe78ae3af60/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/e0/f5/24e0f552-f763-742b-d840-9d37c1b77564/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 2,
+      "title": "Claude by Anthropic",
+      "artist": "Anthropic PBC",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 3,
       "title": "실손24",
       "artist": "Korean Insurance Development Institute Inc.",
       "category": "",
@@ -20,34 +29,16 @@
       "price": "무료"
     },
     {
-      "rank": 3,
-      "title": "Claude by Anthropic",
-      "artist": "Anthropic PBC",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/cb/db/f2cbdb69-e940-3a5b-8d08-9316b8b454f7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
       "rank": 4,
-      "title": "키링 - 나만의 비서",
-      "artist": "Levit Incorporation",
+      "title": "올리브영",
+      "artist": "CJ Olive Young Corporation",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81/id873779010",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/18/d5/8f18d5b1-679f-0b71-1ad3-d4f0b9eac351/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 5,
-      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
-      "artist": "Hana Bank",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/47/6e/90476ed0-fb0f-8f62-f387-173a156bb99b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 6,
       "title": "Google Gemini",
       "artist": "Google",
       "category": "",
@@ -56,7 +47,7 @@
       "price": "무료"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Trip.com 트립닷컴 - 여행 할인 예약",
       "artist": "Trip.com Travel Singapore Pte. Ltd.",
       "category": "",
@@ -65,30 +56,39 @@
       "price": "무료"
     },
     {
-      "rank": 8,
-      "title": "카카오 T 픽커 - 퀵, 도보, 대리, 한차배송",
-      "artist": "Kakao Mobility Corp.",
+      "rank": 7,
+      "title": "키링 - 나만의 비서",
+      "artist": "Levit Incorporation",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4-t-%ED%94%BD%EC%BB%A4-%ED%80%B5-%EB%8F%84%EB%B3%B4-%EB%8C%80%EB%A6%AC-%ED%95%9C%EC%B0%A8%EB%B0%B0%EC%86%A1/id1540529332",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/a9/15/8da91591-d173-6bf6-44ff-12dbb4c1e9ed/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/ce/72/b2ce72f7-3e08-e3ae-9b46-925dd9cdff4e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
+      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
+      "artist": "Hana Bank",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/47/6e/90476ed0-fb0f-8f62-f387-173a156bb99b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 9,
-      "title": "Spotify (스포티파이) : 뮤직 & 팟캐스트 앱",
-      "artist": "Spotify",
+      "title": "DramaWave -일본 / 한국 / 인기 단편 드라마",
+      "artist": "SKYWORK AI PTE LTD",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/spotify-%EC%8A%A4%ED%8F%AC%ED%8B%B0%ED%8C%8C%EC%9D%B4-%EB%AE%A4%EC%A7%81-%ED%8C%9F%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%95%B1/id324684580",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/dramawave-%EC%9D%BC%EB%B3%B8-%ED%95%9C%EA%B5%AD-%EC%9D%B8%EA%B8%B0-%EB%8B%A8%ED%8E%B8-%EB%93%9C%EB%9D%BC%EB%A7%88/id6670430706",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/9e/ef/899eef44-3153-8eff-f71d-afa81408d15d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 10,
-      "title": "쿠펀치",
-      "artist": "Coupang Corp.",
+      "title": "듀오링고(Duolingo): 언어 학습",
+      "artist": "Duolingo",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%BF%A0%ED%8E%80%EC%B9%98/id1463753771",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/84/46/4d844662-8700-eef2-85aa-6d799e65f876/AppIcon-fats-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0-duolingo-%EC%96%B8%EC%96%B4-%ED%95%99%EC%8A%B5/id570060128",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
