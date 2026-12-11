@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:01:58.190Z",
+  "updatedAt": "2026-12-11T11:54:44.911Z",
   "items": [
     {
       "rank": 1,
@@ -12,6 +12,15 @@
     },
     {
       "rank": 2,
+      "title": "Claude Duet by Anthropic",
+      "artist": "Anthropic PBC",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 3,
       "title": "피클: 나만의 AI 에이전트",
       "artist": "Pickle Company",
       "category": "",
@@ -20,7 +29,16 @@
       "price": "무료"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "네이버플러스 스토어",
+      "artist": "NAVER Corp.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%86%A0%EC%96%B4/id6738063154",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/4e/b3/3d4eb3e6-31df-512d-7908-d28c0278d0f8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 5,
       "title": "맥도날드",
       "artist": "McDonald's Global Markets LLC",
       "category": "",
@@ -29,7 +47,7 @@
       "price": "무료"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "Claude by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
@@ -38,7 +56,7 @@
       "price": "무료"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
       "artist": "Hana Bank",
       "category": "",
@@ -47,16 +65,7 @@
       "price": "무료"
     },
     {
-      "rank": 6,
-      "title": "Meta AI",
-      "artist": "Meta Platforms, Inc.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/meta-ai/id1558240027",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/53/65/5e5365d4-5e0b-a4e4-921d-a1597bd35705/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "title": "실손24",
       "artist": "Korean Insurance Development Institute Inc.",
       "category": "",
@@ -65,7 +74,7 @@
       "price": "무료"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Google Gemini",
       "artist": "Google",
       "category": "",
@@ -74,21 +83,12 @@
       "price": "무료"
     },
     {
-      "rank": 9,
-      "title": "네이버플러스 스토어",
-      "artist": "NAVER Corp.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%86%A0%EC%96%B4/id6738063154",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/b9/c8/94b9c811-8e59-5522-cc50-bf3cc7087b65/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
       "rank": 10,
-      "title": "淘宝-万能的淘宝！",
-      "artist": "浙江淘宝网络有限公司",
+      "title": "멜로디 파티 - 노래방，게임，친구들과 함께 플레이",
+      "artist": "Joyparty Singapore Pte. Ltd",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%E6%B7%98%E5%AE%9D-%E4%B8%87%E8%83%BD%E7%9A%84%E6%B7%98%E5%AE%9D/id387682726",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/13/a5/f713a5cd-9316-f7f3-9802-fbad55762c04/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EB%A9%9C%EB%A1%9C%EB%94%94-%ED%8C%8C%ED%8B%B0-%EB%85%B8%EB%9E%98%EB%B0%A9-%EA%B2%8C%EC%9E%84-%EC%B9%9C%EA%B5%AC%EB%93%A4%EA%B3%BC-%ED%95%A8%EA%BB%98-%ED%94%8C%EB%A0%88%EC%9D%B4/id6578442566",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/80/64/218064b2-f306-3f6f-8c1b-4bb6fc08d741/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
