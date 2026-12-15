@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:27:33.616Z",
+  "updatedAt": "2026-12-15T16:22:55.699Z",
   "items": [
     {
       "rank": 1,
@@ -21,15 +21,6 @@
     },
     {
       "rank": 3,
-      "title": "네이버페이",
-      "artist": "Naver Financial Corporation",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/91/01/ee9101c8-131f-9a3f-9ba6-d780e0225649/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 4,
       "title": "네이버플러스 스토어",
       "artist": "NAVER Corp.",
       "category": "",
@@ -38,7 +29,25 @@
       "price": "무료"
     },
     {
+      "rank": 4,
+      "title": "이음큐브",
+      "artist": "Daum Corp.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C/id6824723650",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/a4/c1/4da4c125-fa3b-e208-f146-c3fb83e5779e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
       "rank": 5,
+      "title": "네이버페이",
+      "artist": "Naver Financial Corporation",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/91/01/ee9101c8-131f-9a3f-9ba6-d780e0225649/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 6,
       "title": "Claude Duet by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
@@ -47,16 +56,25 @@
       "price": "무료"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Claude by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
       "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/be/ea98beed-bde1-a3f9-4d86-2363c56f0bb5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "에이닷올 - 모두의 AI",
+      "artist": "SK Telecom",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id1615345993",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/4e/75/334e751e-025b-3ebb-be33-c55ed943d84d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
       "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
       "artist": "Hana Bank",
       "category": "",
@@ -65,30 +83,12 @@
       "price": "무료"
     },
     {
-      "rank": 8,
-      "title": "실손24",
-      "artist": "Korean Insurance Development Institute Inc.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%8B%A4%EC%86%9024/id6553966660",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4e/5e/bf4e5e78-14f8-927e-4a0d-74a72c8e9dce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 9,
-      "title": "Google Gemini",
-      "artist": "Google",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
       "rank": 10,
-      "title": "Trip.com 트립닷컴 - 여행 할인 예약",
-      "artist": "Trip.com Travel Singapore Pte. Ltd.",
+      "title": "모두의 AI - 모아이",
+      "artist": "Damin Yoon",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/trip-com-%ED%8A%B8%EB%A6%BD%EB%8B%B7%EC%BB%B4-%EC%97%AC%ED%96%89-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD/id681752345",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/5f/3b/5c5f3bd2-1ffe-64dc-6624-40508f104384/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%91%90%EC%9D%98-ai-%EB%AA%A8%EC%95%84%EC%9D%B4/id6747667342",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/1b/49/791b4905-2d2d-1902-50fe-a4edd8a98207/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
