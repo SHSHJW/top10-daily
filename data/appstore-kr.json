@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:03:46.755Z",
+  "updatedAt": "2026-12-17T02:59:36.536Z",
   "items": [
     {
       "rank": 1,
@@ -7,7 +7,7 @@
       "artist": "Meta Platforms, Inc.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/8f/1b/098f1bff-d194-9ce9-cb36-92f4c6bf4dbf/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d1/5e/31d15e86-2744-b993-b2a7-830a229d159d/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -25,7 +25,7 @@
       "artist": "NAVER Corp.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/43/92/aa439256-7e2b-2b1c-4402-7806edfcc0ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/16/b0/a216b001-7a5f-1e9c-d536-a29520fc4af2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -48,15 +48,6 @@
     },
     {
       "rank": 6,
-      "title": "Claude Duet by Anthropic",
-      "artist": "Anthropic PBC",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/96/58/b2965888-4867-b4b2-c582-447ec9e81189/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 7,
       "title": "Claude by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
@@ -65,16 +56,16 @@
       "price": "무료"
     },
     {
-      "rank": 8,
-      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
-      "artist": "Hana Bank",
+      "rank": 7,
+      "title": "Claude Duet by Anthropic",
+      "artist": "Anthropic PBC",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/82/cd/9082cd05-6275-80a6-f798-b571b6893e0e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/5a/b9/6c5ab91f-43c4-1113-b1aa-54c4dce0eadc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "에이닷올 - 모두의 AI",
       "artist": "SK Telecom",
       "category": "",
@@ -83,12 +74,21 @@
       "price": "무료"
     },
     {
-      "rank": 10,
-      "title": "네이버페이",
-      "artist": "Naver Financial Corporation",
+      "rank": 9,
+      "title": "ZARA",
+      "artist": "Industria de Diseno Textil, S.A.",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/7c/4e/f87c4e53-46f3-5de7-c477-c663f2c40f71/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/zara/id547951480",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/15/d6/8115d680-cb5e-38fb-ad00-96053763306e/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 10,
+      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
+      "artist": "Hana Bank",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/82/cd/9082cd05-6275-80a6-f798-b571b6893e0e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
