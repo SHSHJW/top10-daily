@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:59:36.536Z",
+  "updatedAt": "2026-12-18T01:55:50.010Z",
   "items": [
     {
       "rank": 1,
@@ -7,7 +7,7 @@
       "artist": "Meta Platforms, Inc.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d1/5e/31d15e86-2744-b993-b2a7-830a229d159d/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -34,20 +34,11 @@
       "artist": "NAVER Corp.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%86%A0%EC%96%B4/id6738063154",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/4e/b3/3d4eb3e6-31df-512d-7908-d28c0278d0f8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/ab/96/e1ab96d9-fc8b-65d1-d206-968c18b247d8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 5,
-      "title": "이음큐브 - 모두의 AI",
-      "artist": "Daum Corp.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id6824723650",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/72/de/2572deba-c69a-fc23-2955-0ed0a8c68216/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 6,
       "title": "Claude by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
@@ -56,39 +47,48 @@
       "price": "무료"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Claude Duet by Anthropic",
       "artist": "Anthropic PBC",
       "category": "",
       "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/5a/b9/6c5ab91f-43c4-1113-b1aa-54c4dce0eadc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/00/e2/1b00e236-b7b9-b51c-86a8-b19ebd5bcb81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 7,
+      "title": "대한항공 My",
+      "artist": "Korean Air Lines Co., Ltd",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/e8/ff/d0e8ff24-7728-8925-d599-0308ec8931f1/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 8,
-      "title": "에이닷올 - 모두의 AI",
-      "artist": "SK Telecom",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id1615345993",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/4e/75/334e751e-025b-3ebb-be33-c55ed943d84d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 9,
-      "title": "ZARA",
-      "artist": "Industria de Diseno Textil, S.A.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/zara/id547951480",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/15/d6/8115d680-cb5e-38fb-ad00-96053763306e/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 10,
       "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
       "artist": "Hana Bank",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/82/cd/9082cd05-6275-80a6-f798-b571b6893e0e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
+      "title": "이음큐브 - 모두의 AI",
+      "artist": "Daum Corp.",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id6824723650",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/a7/6e/efa76e1b-3e75-0ec2-515a-68ead10d799a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 10,
+      "title": "에이닷올 - 모두의 AI",
+      "artist": "SK Telecom",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id1615345993",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/4e/75/334e751e-025b-3ebb-be33-c55ed943d84d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
