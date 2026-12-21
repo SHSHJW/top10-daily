@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:40:01.523Z",
+  "updatedAt": "2026-12-21T01:48:25.458Z",
   "items": [
     {
       "rank": 1,
@@ -7,7 +7,7 @@
       "artist": "Meta Platforms, Inc.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -16,7 +16,7 @@
       "artist": "Pickle Company",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/e0/f5/24e0f552-f763-742b-d840-9d37c1b77564/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/d1/58/09d1584d-c239-ac2c-3457-d1e129230a61/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -34,7 +34,7 @@
       "artist": "Anthropic PBC",
       "category": "",
       "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/5d/b8/ad5db814-52e0-ccd6-d3f4-d145aedbf0c4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -48,33 +48,6 @@
     },
     {
       "rank": 6,
-      "title": "버드 - AI 얼리버드",
-      "artist": "NAVER Corp.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/a6/ef/d7a6ef5b-f8d3-de31-8e91-a62480430071/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 7,
-      "title": "대한항공 My",
-      "artist": "Korean Air Lines Co., Ltd",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/53/6b/ee536b78-95bc-6055-1073-ff987f07ebd9/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 8,
-      "title": "ICN SMARTPASS (인천공항 스마트패스)",
-      "artist": "인천국제공항공사",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/icn-smartpass-%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A8%EC%8A%A4/id6443837919",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/0e/bd/a30ebd1a-0661-99fc-7edc-bfc609a66c47/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 9,
       "title": "캐치테이블",
       "artist": "WADcorp",
       "category": "",
@@ -83,12 +56,39 @@
       "price": "무료"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "ICN SMARTPASS (인천공항 스마트패스)",
+      "artist": "인천국제공항공사",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/icn-smartpass-%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A8%EC%8A%A4/id6443837919",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/0e/bd/a30ebd1a-0661-99fc-7edc-bfc609a66c47/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
       "title": "Google Gemini",
       "artist": "Google",
       "category": "",
       "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 9,
+      "title": "대한항공 My",
+      "artist": "Korean Air Lines Co., Ltd",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/53/6b/ee536b78-95bc-6055-1073-ff987f07ebd9/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 10,
+      "title": "머니차곡 - 똑똑한 공유 가계부",
+      "artist": "Egg Toast Lab",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/%EB%A8%B8%EB%8B%88%EC%B0%A8%EA%B3%A1-%EB%98%91%EB%98%91%ED%95%9C-%EA%B3%B5%EC%9C%A0-%EA%B0%80%EA%B3%84%EB%B6%80/id6787290101",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/e8/a2/c5e8a2b7-1c7f-dd75-3021-bac3eda1e41a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
