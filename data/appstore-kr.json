@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T02:59:57.899Z",
+  "updatedAt": "2026-12-25T02:53:03.000Z",
   "items": [
     {
       "rank": 1,
-      "title": "Google Authenticator",
-      "artist": "Google",
+      "title": "Meta Muse",
+      "artist": "Meta Platforms, Inc.",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/google-authenticator/id388497605",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -21,20 +21,20 @@
     },
     {
       "rank": 3,
-      "title": "Meta Muse",
-      "artist": "Meta Platforms, Inc.",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 4,
       "title": "버드 - AI 얼리버드",
       "artist": "NAVER Corp.",
       "category": "",
       "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/c2/ae/e6c2aee3-181f-6cef-d5b9-a1b825757d7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 4,
+      "title": "Google Authenticator",
+      "artist": "Google",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/google-authenticator/id388497605",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
@@ -48,15 +48,6 @@
     },
     {
       "rank": 6,
-      "title": "Claude by Anthropic",
-      "artist": "Anthropic PBC",
-      "category": "",
-      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/d9/86/7ed986b9-62b5-3bb9-46ab-ad8729af801b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "price": "무료"
-    },
-    {
-      "rank": 7,
       "title": "투썸하트",
       "artist": "A TWOSOME PLACE CO., LTD",
       "category": "",
@@ -65,30 +56,39 @@
       "price": "무료"
     },
     {
-      "rank": 8,
-      "title": "하나은행, 새로워진 하나원큐를 경험해 보세요",
-      "artist": "Hana Bank",
+      "rank": 7,
+      "title": "Claude by Anthropic",
+      "artist": "Anthropic PBC",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/82/cd/9082cd05-6275-80a6-f798-b571b6893e0e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/0b/08/c50b0874-fc39-c053-d8b2-746cdf69d982/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "price": "무료"
+    },
+    {
+      "rank": 8,
+      "title": "Open Me Later",
+      "artist": "Quiet Lark LLC",
+      "category": "",
+      "url": "https://apps.apple.com/kr/app/open-me-later/id6847555527",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/38/a6/fb38a608-1b52-42b6-71a1-27e018afd40c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 9,
-      "title": "실손24",
-      "artist": "Korean Insurance Development Institute Inc.",
+      "title": "Google Flow",
+      "artist": "Google",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/%EC%8B%A4%EC%86%9024/id6553966660",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4e/5e/bf4e5e78-14f8-927e-4a0d-74a72c8e9dce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/google-flow/id6751294549",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/59/f1/0759f131-1e4e-3800-b626-f0b5449923cf/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-0-0-85-220.png/100x100bb.png",
       "price": "무료"
     },
     {
       "rank": 10,
-      "title": "Google Gemini",
-      "artist": "Google",
+      "title": "캐치테이블",
+      "artist": "WADcorp",
       "category": "",
-      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "url": "https://apps.apple.com/kr/app/%EC%BA%90%EC%B9%98%ED%85%8C%EC%9D%B4%EB%B8%94/id1485193566",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/50/1e/04501e95-6b96-6df9-56b2-eacf614502fa/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "price": "무료"
     }
   ]
